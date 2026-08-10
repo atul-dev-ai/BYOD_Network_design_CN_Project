@@ -9,9 +9,9 @@ Here's the team that worked on this project:
 | Name | Student ID |
 | :--- | :--- |
 | **Atul Paul** | `252-16-052` |
-| **Shams Ibne Mohsin** | `252-16-025` |
-| **Shaakila Akter Aloooooo** | `252-16-27` |
-| **Mosrat Jahan Mochranochri** | `252-16-040` |
+| **MD SHAMS IBNE MOHSIN** | `252-16-025` |
+| **Shakila Akter Alo** | `252-16-34` |
+| **Mosrat Zahan Jabin ** | `252-16-040` |
 
 ## 💡 About the Project
 
